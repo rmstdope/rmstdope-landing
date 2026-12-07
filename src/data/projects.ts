@@ -30,8 +30,8 @@ const curated: Curated[] = [
     id: "neser",
     category: "emu",
     summary:
-      "Nintendo emulation systems engine in Rust focused on hardware accuracy and compatibility: NES, Game Boy/Color, Game Boy Advance and SNES, with native desktop and browser frontends sharing audio, video, input and save-state code.",
-    tags: ["nes", "gameboy", "gba", "snes"],
+      "Nintendo emulation systems engine in Rust focused on hardware accuracy and compatibility: NES, Game Boy/Color, Game Boy Advance, SNES and N64. Played mainly through the web frontend, with multiplayer over WebRTC.",
+    tags: ["nes", "gameboy", "gba", "snes", "n64", "webrtc"],
     live: "https://neser.rmstdope.eu",
   },
   {
@@ -46,7 +46,7 @@ const curated: Curated[] = [
     id: "cerebro",
     category: "agent",
     summary:
-      "Runs a fleet of AI coding agents on your repository: each piece of work is planned, built test-first in its own worktree, reviewed and merged, while you stay the navigator.",
+      "Runs a fleet of AI coding agents on your repository in an end-to-end workflow: each piece of work is planned, built test-first in its own worktree, reviewed and merged, while you stay the navigator.",
     tags: ["ai-agents", "worktrees", "tui"],
   },
   {
@@ -59,16 +59,16 @@ const curated: Curated[] = [
     id: "retroquest",
     category: "game",
     summary:
-      "A retro-style text adventure built with AI. Runs in the browser; the engine and all acts were ported from Python to TypeScript in 2026.",
-    tags: ["text-adventure", "browser"],
+      "A point-and-click adventure in four acts that runs in the browser. All media in the game is generated with open-weight models.",
+    tags: ["point-and-click", "browser", "open-weights"],
     live: "https://retroquest.rmstdope.eu",
   },
   {
-    id: "audio-studio",
+    id: "content-studio",
     category: "game",
     summary:
-      "Audio tool for game narratives: casts voices by audition, records narration line by line and checks every take with Whisper.",
-    tags: ["voice", "narration", "whisper"],
+      "Content tool for games: generates images, music and sound effects, and records narratives by casting voices by audition, recording line by line and checking every take with Whisper.",
+    tags: ["images", "music", "sfx", "narration"],
   },
   {
     id: "dominos",
